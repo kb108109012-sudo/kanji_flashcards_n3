@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kanji Flashcards</title>
+    <link rel="stylesheet" href="static/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <div class="app-header">
+        <h1>Kanji Flashcards</h1>
+        <p class="subtitle">Learn kanji with readings and meanings — N3 lessons</p>
+      </div>
+
+      <div class="deck-selector">
+        <button id="deck-1" class="deck-btn active">Deck 1 (Kanji 1)</button>
+        <button id="deck-2" class="deck-btn">Deck 2 (Kanji 6-10)</button>
+        <button id="deck-3" class="deck-btn">Deck 3 (Kanji 11-15)</button>
+      </div>
+
+      <section class="card-area">
+        <div id="card" class="card">
+          <div class="card-inner" id="card-inner">
+            <div class="card-face card-front" id="card-front"></div>
+            <div class="card-face card-back" id="card-back">
+              <div id="card-reading" class="card-reading"></div>
+              <div id="card-meaning" class="card-meaning"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="controls">
+        <button id="prev">◀ Prev</button>
+        <button id="flip">Flip</button>
+        <button id="next">Next ▶</button>
+        <button id="shuffle">Shuffle</button>
+      </div>
+
+      <div id="status" class="status">Loading cards…</div>
+
+    
+
+    <script src="static/app.js" defer></script>
+  </body>
+</html>
